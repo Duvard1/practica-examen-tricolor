@@ -1,50 +1,61 @@
-# Welcome to your Expo app 👋
+# Práctica Examen 1 - La Tricolor 🇪🇨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este proyecto es una aplicación móvil híbrida desarrollada en **React Native** con **Expo** (v54) para la materia **Programación para Dispositivos Móviles (SI10-001)** del Décimo Semestre en la **Universidad Central del Ecuador**.
 
-## Get started
+La aplicación muestra información detallada, la plantilla y el historial de la Selección Ecuatoriana de Fútbol ("La Tricolor").
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📱 Pantallas y Estructura
 
-2. Start the app
+La aplicación utiliza la navegación basada en archivos de `expo-router` y consta de las siguientes secciones:
 
-   ```bash
-   npx expo start
-   ```
+### 1. Splash Screen Personalizado
+Al iniciar la aplicación, se muestra una pantalla de carga personalizada durante **4 segundos**:
+* **Ubicación:** [components/splash-screen.tsx](file:///c:/Users/USER/Documents/Universidad%20Central%20del%20Ecuador/Decimo%20Semestre/Programaci%C3%B3n%20para%20Dispositivos%20M%C3%B3viles%20SI10-001/Deberes%20Individuales/practica-examen-1/components/splash-screen.tsx)
+* **Contenido:** Imagen representativa (`gato.png`) y el título "Práctica Examen Final".
 
-In the output, you'll find options to open the app in a
+### 2. Navegación por Pestañas (Tabs Layout)
+Una vez transcurrido el tiempo de carga, se accede a la navegación principal:
+* **Inicio (`/` - `app/(tabs)/index.tsx`):**
+  * Presenta el escudo de la Federación Ecuatoriana de Fútbol, el título "La Tricolor" y una descripción introductoria.
+  * Botones de acción rápida:
+    * **Ver Plantilla**: Navega a la pestaña de la plantilla.
+    * **Más Información**: Abre un modal detallado sobre la historia de la selección.
+* **Plantilla (`/explore` - `app/(tabs)/explore.tsx`):**
+  * Muestra el título "Plantilla" y una fotografía de alta resolución de la plantilla oficial de la selección ecuatoriana.
+* **Modal Informativo (`/modal` - `app/modal.tsx`):**
+  * Presenta un modal con el historial de participaciones de Ecuador en las Copas Mundiales de la FIFA (2002, 2006, 2014 y 2022).
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Tecnologías Utilizadas
 
-## Get a fresh project
+* **Framework:** [Expo](https://expo.dev) y [React Native](https://reactnative.dev/).
+* **Ruteador:** `expo-router` con navegación basada en pestañas y soporte para vistas modales.
+* **Tipado:** TypeScript.
+* **Estilos:** Vanilla StyleSheet de React Native para layouts flexibles, responsivos y adaptados a dispositivos móviles.
 
-When you're ready, run:
+---
 
+## 🚀 Cómo Empezar
+
+Sigue los siguientes pasos para ejecutar la aplicación de forma local:
+
+### 1. Instalar Dependencias
+Instala los paquetes necesarios definidos en el `package.json`:
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Iniciar el Servidor de Desarrollo
+Ejecuta el comando para inicializar el bundler de Expo limpiando la caché si es necesario:
+```bash
+npx expo start -c
+```
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 3. Ejecutar en Dispositivo o Emulador
+En la consola de comandos de Expo, presiona:
+* `a` para abrir en un emulador o dispositivo físico de **Android**.
+* `w` para probar en el navegador **Web**.
+* Utiliza la aplicación **Expo Go** en tu smartphone escaneando el código QR generado.
