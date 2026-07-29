@@ -4,12 +4,15 @@ export function CustomSplashScreen() {
     return (
         <View style={styles.container}>
             <Image
-                source={require('@/assets/images/gato.png')}
+                source={require('@/assets/images/españa.png')}
                 style={styles.image}
                 resizeMode='contain'
             />
             <Text style={styles.text}>
-                Practica Examen Final
+                BIENVENIDO
+            </Text>
+            <Text style={styles.text}>
+                Torneo de Selecciones 2026
             </Text>
         </View>
     );
@@ -18,7 +21,7 @@ export function CustomSplashScreen() {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: '#fff',
+        backgroundColor: '#0038A8',
         alignItems: 'center',
         justifyContent: 'center',
     },
@@ -30,6 +33,6 @@ const styles = StyleSheet.create({
         marginTop: 20,
         fontSize: 22,
         fontWeight: 'bold',
-        color: '#0038A8',
+        color: '#fff',
     },
 });

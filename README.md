@@ -1,8 +1,6 @@
-# Práctica Examen 1 - La Tricolor 🇪🇨
+# Examen Dispositivos Moviles - Mundial 2026
 
 Este proyecto es una aplicación móvil híbrida desarrollada en **React Native** con **Expo** (v54) para la materia **Programación para Dispositivos Móviles (SI10-001)** del Décimo Semestre en la **Universidad Central del Ecuador**.
-
-La aplicación muestra información detallada, la plantilla y el historial de la Selección Ecuatoriana de Fútbol ("La Tricolor").
 
 ---
 

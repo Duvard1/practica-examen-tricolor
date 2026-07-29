@@ -5,24 +5,30 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.hero}>
-        <Text style={styles.heroEmoji}>
-          EC
+        <Text style={styles.heroTitle}>
+          Hola, Diego Noguera
+        </Text>
+        <Text style={styles.heroSubtitle}>
+          Torneo de selecciones 2026
+        </Text>
+        <Text style={styles.info}>
+          SEGUNDO LUGAR
         </Text>
         <Image
-          source={require('@/assets/images/Logo-EC.png')}
+          source={require('@/assets/images/argentina.png')}
           style={styles.image}
           resizeMode='contain'
         />
-        <Text style={styles.heroTitle}>
-          La Tricolor
-        </Text>
-        <Text style={styles.heroSubtitle}>
-          Selección del Ecuador
-        </Text>
       </View>
 
       <Text style={styles.info}>
-        La selección ecuatoriana de fútbol representa al país en competiciones internacionales desde 1938. Viste de amarillo, azul y rojo, los colores de la bandera nacional, y ha disputado tres Copas del Mundo.
+        DIRECTOR TECNICO: L. Scaloni
+      </Text>
+      <Text style={styles.info}>
+        CAPITAN: L. Messi
+      </Text>
+      <Text style={styles.info}>
+        FINAL: 1-2
       </Text>
 
       <View style={styles.actions}>
@@ -109,6 +115,6 @@ const styles = StyleSheet.create({
   },
   image: {
     width: 250,
-    height: 250,
+    height: 100,
   },
 });
